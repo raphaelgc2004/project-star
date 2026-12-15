@@ -1,0 +1,41 @@
+:root {
+  /* Paleta Editorial - Papel & Tinta */
+  --bg-canvas: #F7F5F0;         /* Off-white literário (fundo principal) */
+  --bg-surface: #FFFFFF;        /* Superfície de cards */
+  --bg-surface-alt: #EFECE4;    /* Tom de areia suave para seções alternadas */
+
+  /* Identidade Azul (Acadêmico & Institucional) */
+  --blue-900: #0F233C;          /* Títulos principais e rodapé */
+  --blue-700: #1B4980;          /* Azul de destaque moderno */
+  --blue-100: #E7EEF7;          /* Fundo sutil azulado */
+
+  /* Identidade Verde (Crescimento & Ação) */
+  --green-800: #0B533E;         /* Hover de botões principais */
+  --green-700: #0F6E52;         /* Verde esmeralda moderno (CTA principal) */
+  --green-500: #19946E;         /* Detalhes e indicadores */
+  --green-100: #E5F3EE;         /* Fundo sutil esverdeado */
+
+  /* Tipografia & Textos */
+  --text-primary: #142234;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-inverse: #F8FAFC;
+
+  /* Bordas & Sombras */
+  --border-subtle: rgba(15, 35, 60, 0.10);
+  --border-strong: rgba(15, 35, 60, 0.20);
+  --shadow-sm: 0 2px 8px rgba(15, 35, 60, 0.05);
+  --shadow-md: 0 12px 28px rgba(15, 35, 60, 0.08);
+
+  /* Fontes */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Escala & Espaçamentos */
+  --container-max: 1180px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
